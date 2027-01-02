@@ -1,10 +1,12 @@
 {
-  "kod": 17,
-  "surum": "2.11",
-  "dosya": "ULSPlayer-2.11.apk",
-  "boyut": 4654119,
-  "sha256": "fca1cbbc99de8a3968614f87c5a73d4ef5ddbe19cf1bb960d4dffd87a5846447",
+  "kod": 18,
+  "surum": "2.12",
+  "dosya": "ULSPlayer-2.12.apk",
+  "boyut": 4658098,
+  "sha256": "960e77250413a4bcf1dcd8c3349fbba71c3fb3ac03a63c460e7b412ac872c80e",
   "yenilikler": [
-    "Güncellemeler yeni adresten gelecek. Lütfen bu sürümü kurun."
+    "Bağlantı kopunca canlı yayın atlamadan kaldığı yerden sürer.",
+    "Telefonda kısa Wi-Fi kesintilerine karşı daha fazla yayın biriktirir.",
+    "Bildirim sesi geldiğinde yayın yeniden açılmaz."
   ]
 }
